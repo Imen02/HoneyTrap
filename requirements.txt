@@ -1,0 +1,9 @@
+# HoneyTrap — Honeypot TCP interactif
+# Équipe : Imen Alouani · Molka Ben Sdira · Yasmine Labassi (ISI — Université de Tunis El Manar)
+#
+# Python 3.8 ou plus récent (testé avec Python 3.10 sous Windows 11).
+# Tout le reste (socket, threading, argparse, json, html...) fait partie de la
+# bibliothèque standard de Python.
+
+rich>=13.0        # console stylée
+paramiko>=3.4     # vrai serveur SSH chiffré (sans paramiko, le service SSH reste en mode texte)
